@@ -1,0 +1,8 @@
+┌ Info: 2025-11-03 10:33:43 Watching ["E:\\GitHub\\MyApp\\MyApp"]
+└ @ GenieAutoReload C:\Users\TR\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:19
+┌ Info: 2025-11-03 10:33:44 Autoreloading
+└ @ GenieAutoReload C:\Users\TR\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Info: 2025-11-03 10:33:46 Web Server starting at http://127.0.0.1:8000 - press Ctrl/Cmd+C to stop the server. 
+└ @ Genie.Server C:\Users\TR\.julia\packages\Genie\0FY0g\src\Server.jl:194
+┌ Info: 2025-11-03 10:33:46 Listening on: 127.0.0.1:8000, thread id: 1
+└ @ HTTP.Servers C:\Users\TR\.julia\packages\HTTP\ShTJs\src\Servers.jl:382
